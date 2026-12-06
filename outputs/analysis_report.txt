@@ -1,0 +1,60 @@
+Raw: (5025, 14) | duplicates (ignoring id): 25 | missing cells: 504
+
+After de-duplication: (5000, 14) | default rate: 16.4%
+
+Missing by column:
+annual_income         100
+employment_years      250
+credit_utilization    150
+
+Correlation with default (strongest):
+credit_score         -0.302
+interest_rate         0.286
+past_delinquencies    0.242
+dti                   0.135
+annual_income        -0.090
+
+Default rate by home_ownership:
+home_ownership
+Rent        18.7
+Mortgage    14.5
+Own         14.2
+
+Default rate by loan_purpose:
+loan_purpose
+Business              19.9
+Car                   17.6
+Debt Consolidation    16.5
+Home Improvement      15.0
+Medical               14.5
+Education             14.0
+
+Default rate by term_months:
+term_months
+60    18.8
+36    15.1
+
+MODEL COMPARISON
+                     CV ROC-AUC  Test ROC-AUC  Accuracy  Precision  Recall     F1  Threshold
+Model                                                                                       
+Logistic Regression       0.783         0.756     0.711      0.324   0.701  0.443      0.500
+Random Forest             0.769         0.748     0.773      0.375   0.573  0.453      0.500
+Gradient Boosting         0.759         0.739     0.704      0.306   0.634  0.413      0.164
+
+Best model by ROC-AUC: Logistic Regression
+
+Top drivers of default:
+credit_score          0.1370
+dti                   0.0268
+annual_income         0.0211
+credit_utilization    0.0137
+past_delinquencies    0.0107
+
+Risk tiers (test set):
+           count  actual_default_rate
+tier                                 
+Very Low     200                  5.5
+Low          200                  7.0
+Medium       200                  8.5
+High         200                 20.5
+Very High    200                 40.5

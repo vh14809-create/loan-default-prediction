@@ -1,0 +1,6 @@
+tier,count,actual_default_rate
+Very Low,200,5.5
+Low,200,7.0
+Medium,200,8.5
+High,200,20.5
+Very High,200,40.5

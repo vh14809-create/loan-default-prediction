@@ -1,0 +1,4 @@
+Model,CV ROC-AUC,Test ROC-AUC,Accuracy,Precision,Recall,F1,Threshold
+Logistic Regression,0.783,0.756,0.711,0.324,0.701,0.443,0.5
+Random Forest,0.769,0.748,0.773,0.375,0.573,0.453,0.5
+Gradient Boosting,0.759,0.739,0.704,0.306,0.634,0.413,0.164
